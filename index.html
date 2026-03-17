@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCreativeSpace | Home</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">MyCreativeSpace</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION with Parallax -->
+    <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('assets/images/hero-bg.jpg');">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <span class="greeting">WELCOME TO MY CREATIVE WORLD</span>
+            <h1>I'm <span class="highlight">Rahul Sharma</span></h1>
+            <p class="tagline">I create beautiful things that inspire & connect</p>
+            <div class="hero-buttons">
+                <a href="gallery.html" class="btn primary-btn">Explore My Work</a>
+                <a href="contact.html" class="btn secondary-btn">Let's Collaborate</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+
+    <!-- FEATURED WORK SECTION -->
+    <section class="featured">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">My Portfolio</span>
+                <h2>Featured Creations</h2>
+                <div class="divider"></div>
+                <p class="section-description">A glimpse of my best work that showcases creativity, passion, and attention to detail</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/images/work-1.jpg" alt="Brand Identity Design">
+                    <div class="gallery-overlay">
+                        <span class="project-category">Branding</span>
+                        <h3>Luxe Beauty Identity</h3>
+                        <p>Complete brand identity for a premium beauty brand</p>
+                        <a href="gallery.html" class="view-btn"><i class="fas fa-eye"></i></a>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/images/work-1.jpg" alt="Digital Art">
+                    <div class="gallery-overlay">
+                        <span class="project-category">Digital Art</span>
+                        <h3>Dreamscape Series</h3>
+                        <p>Abstract digital illustrations inspired by nature</p>
+                        <a href="gallery.html" class="view-btn"><i class="fas fa-eye"></i></a>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="assets/images/work-1.jpg" alt="Photography">
+                    <div class="gallery-overlay">
+                        <span class="project-category">Photography</span>
+                        <h3>Urban Rhythms</h3>
+                        <p>Street photography capturing city life moments</p>
+                        <a href="gallery.html" class="view-btn"><i class="fas fa-eye"></i></a>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="assets/images/work-1.jpg" alt="Web Design">
+                    <div class="gallery-overlay">
+                        <span class="project-category">Web Design</span>
+                        <h3>EcoShop Platform</h3>
+                        <p>Modern e-commerce design for sustainable products</p>
+                        <a href="gallery.html" class="view-btn"><i class="fas fa-eye"></i></a>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="assets/images/work-1.jpg" alt="Illustration">
+                    <div class="gallery-overlay">
+                        <span class="project-category">Illustration</span>
+                        <h3>Children's Book</h3>
+                        <p>Whimsical illustrations for a storybook</p>
+                        <a href="gallery.html" class="view-btn"><i class="fas fa-eye"></i></a>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="assets/images/work-1.jpg" alt="Packaging">
+                    <div class="gallery-overlay">
+                        <span class="project-category">Packaging</span>
+                        <h3>Organic Snacks</h3>
+                        <p>Sustainable packaging design for food products</p>
+                        <a href="gallery.html" class="view-btn"><i class="fas fa-eye"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all" data-aos="fade-up">
+                <a href="gallery.html" class="btn outline-btn">View Full Portfolio <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT PREVIEW SECTION -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <span class="section-subtitle">Who Am I</span>
+                    <h2>Creative Mind & Passionate Storyteller</h2>
+                    <div class="divider left"></div>
+                    <p class="lead">I believe design is not just how it looks, but how it works and how it makes people feel.</p>
+                    <p>Hello! I'm Rahul, a multidisciplinary creative with over 6 years of experience in graphic design, digital art, and visual storytelling. My journey began when I picked up my first camera at age 15, and since then, I've never stopped exploring new ways to express ideas visually.</p>
+                    <p>I've had the privilege of working with startups, established brands, and creative agencies across India and globally. My approach combines strategic thinking with artistic experimentation – every project is an opportunity to solve problems creatively.</p>
+                    
+                    <div class="personal-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">6+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">80+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Projects Done</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Awards Won</span>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html" class="btn primary-btn">Discover My Story</a>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <img src="assets/images/profile.jpg" alt="Rahul Sharma - Creative Designer">
+                    <div class="experience-badge">
+                        <span class="years">6+</span>
+                        <span>Years of Creative Excellence</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">My Expertise</span>
+                <h2>Skills & Proficiencies</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-item" data-aos="fade-right" data-aos-delay="100">
+                    <div class="skill-info">
+                        <span class="skill-name">Adobe Photoshop</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-aos="fade-right" data-aos-delay="150">
+                    <div class="skill-info">
+                        <span class="skill-name">Adobe Illustrator</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-aos="fade-right" data-aos-delay="200">
+                    <div class="skill-info">
+                        <span class="skill-name">Photography</span>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 88%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-aos="fade-right" data-aos-delay="250">
+                    <div class="skill-info">
+                        <span class="skill-name">Figma / UI Design</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-aos="fade-right" data-aos-delay="300">
+                    <div class="skill-info">
+                        <span class="skill-name">After Effects</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-aos="fade-right" data-aos-delay="350">
+                    <div class="skill-info">
+                        <span class="skill-name">Web Design (HTML/CSS)</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Testimonials</span>
+                <h2>What Clients Say</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-item" data-aos="flip-left" data-aos-delay="100">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Rahul transformed our brand identity completely. His creativity and professionalism are outstanding. He understood our vision perfectly and delivered beyond expectations. Highly recommended!"</p>
+                        <div class="client-info">
+                            <img src="assets/images/profile.jpg" alt="Client">
+                            <div>
+                                <h4>Priya Patel</h4>
+                                <span>Founder, Urban Boutique</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item" data-aos="flip-left" data-aos-delay="200">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Working with Rahul was a game-changer for our startup. He designed our website and marketing materials with such creativity and attention to detail. Our customers love the new look!"</p>
+                        <div class="client-info">
+                            <img src="assets/images/profile.jpg" alt="Client">
+                            <div>
+                                <h4>Vikram Mehta</h4>
+                                <span>CEO, TechFlow Solutions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item" data-aos="flip-left" data-aos-delay="300">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The photography portfolio Rahul created for me is simply stunning. He has an incredible eye for detail and knows how to capture emotions. I've received so many compliments!"</p>
+                        <div class="client-info">
+                            <img src="assets/images/profile.jpg" alt="Client">
+                            <div>
+                                <h4>Neha Singh</h4>
+                                <span>Model & Influencer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG PREVIEW SECTION -->
+    <section class="blog-preview">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">From My Blog</span>
+                <h2>Latest Articles & Insights</h2>
+                <div class="divider"></div>
+                <p class="section-description">Thoughts, tips, and stories from my creative journey</p>
+            </div>
+            
+            <div class="blog-grid">
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="blog-card-image">
+                        <img src="assets/images/work-1.jpg" alt="Blog Post">
+                        <div class="blog-date">
+                            <span class="day">15</span>
+                            <span class="month">Mar</span>
+                        </div>
+                    </div>
+                    <div class="blog-card-content">
+                        <h3><a href="blog-post.html">10 Creative Ways to Find Inspiration When You're Stuck</a></h3>
+                        <p class="blog-excerpt">Every creative faces blocks. Here are my proven techniques to break through and find fresh ideas...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                            <span><i class="far fa-comments"></i> 12 comments</span>
+                        </div>
+                        <a href="blog-post.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="blog-card-image">
+                        <img src="assets/images/work-1.jpg" alt="Blog Post">
+                        <div class="blog-date">
+                            <span class="day">28</span>
+                            <span class="month">Feb</span>
+                        </div>
+                    </div>
+                    <div class="blog-card-content">
+                        <h3><a href="blog-post.html">Essential Tools Every Designer Should Master in 2026</a></h3>
+                        <p class="blog-excerpt">From Adobe to Figma to AI tools – here's what you need to stay ahead in the creative industry...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-clock"></i> 8 min read</span>
+                            <span><i class="far fa-comments"></i> 24 comments</span>
+                        </div>
+                        <a href="blog-post.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="blog-card-image">
+                        <img src="assets/images/work-1.jpg" alt="Blog Post">
+                        <div class="blog-date">
+                            <span class="day">10</span>
+                            <span class="month">Feb</span>
+                        </div>
+                    </div>
+                    <div class="blog-card-content">
+                        <h3><a href="blog-post.html">How Nature Inspires My Creative Process: A Personal Journey</a></h3>
+                        <p class="blog-excerpt">Why I take my sketchbook to the mountains and how natural patterns influence my designs...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-clock"></i> 6 min read</span>
+                            <span><i class="far fa-comments"></i> 18 comments</span>
+                        </div>
+                        <a href="blog-post.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="view-all" data-aos="fade-up">
+                <a href="blog.html" class="btn outline-btn">View All Articles <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT CTA SECTION -->
+    <section class="contact-cta">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Have a Project in Mind?</h2>
+                <p>Let's collaborate and create something amazing together. I'm always excited to take on new challenges and bring ideas to life.</p>
+                <a href="contact.html" class="btn primary-btn">Start a Conversation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>MyCreativeSpace</h3>
+                    <p>Creating beautiful and meaningful designs that inspire, connect, and make a difference. Based in Mumbai, serving clients worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="gallery.html">Portfolio</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Testimonials</a></li>
+                        <li><a href="#">Collaborations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-envelope"></i> hello@creativespace.com</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MyCreativeSpace. Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> by Rahul Sharma. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top" title="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
